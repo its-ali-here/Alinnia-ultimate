@@ -3,7 +3,7 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   title: "Trailblazer — Alinnia Studios",
-  description: "Explore the debut motorcycle survival game from an independent game studio.",
+  description: "Explore the motorcycle survival game from an independent game studio.",
 };
 
 export const viewport: Viewport = {
