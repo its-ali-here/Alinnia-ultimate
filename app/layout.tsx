@@ -1,35 +1,13 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Alinnia Studios | Creators of Everland",
-  description:
-    "Alinnia Studios is an independent game development studio. Pre-register for Everland — the next-generation territorial conquest and grand strategy game.",
-  keywords: [
-    "Alinnia Studios",
-    "Everland",
-    "Conquer Countries",
-    "Strategy Game",
-    "Territorial Strategy",
-    "Grand Strategy",
-    "Indie Game Studio",
-    "World Domination Game",
-  ],
-  authors: [{ name: "Alinnia Studios" }],
-  openGraph: {
-    title: "Alinnia Studios | Creators of Everland",
-    description:
-      "Master the map. Command armies, forge alliances, and conquer continents in Everland. Join the Closed Alpha.",
-    url: "https://alinnia.com",
-    siteName: "Alinnia Studios",
-    type: "website",
-  },
-  twitter: {
-    card: "summary_large_image",
-    title: "Alinnia Studios | Creators of Everland",
-    description:
-      "Master the map. Command armies, forge alliances, and conquer continents in Everland. Join the Closed Alpha.",
-  },
+  title: "Trailblazer — Alinnia Studios",
+  description: "Explore the debut motorcycle survival game from an independent game studio.",
+};
+
+export const viewport: Viewport = {
+  themeColor: "#0a101a",
 };
 
 export default function RootLayout({
